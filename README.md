@@ -1,220 +1,189 @@
-<h1 align="center">🐼 Leo Lara (<a href="https://github.com/MADPANDA3D">MADPANDA3D</a>) 🐼</h1>
+<pre align="center">
+█   █  ███  ████  ████   ███  █   █ ████   ███  ████  ████
+██ ██ █   █ █   █ █   █ █   █ ██  █ █   █ █   █     █ █   █
+█ █ █ █████ █   █ ████  █████ █ █ █ █   █ █████  ███  █   █
+█   █ █   █ █   █ █     █   █ █  ██ █   █ █   █     █ █   █
+█   █ █   █ ████  █     █   █ █   █ ████  █   █ ████  ████
+
+        SYSTEMS ONLINE // HUMAN AT THE CONTROLS
+</pre>
+
+<h1 align="center">Leo Lara</h1>
 
 <p align="center">
-  <a href="https://github.com/MADPANDA3D?tab=followers">
-    <img src="https://img.shields.io/github/followers/MADPANDA3D?style=social" alt="Followers" />
-  </a>
-  <a href="https://github.com/MADPANDA3D">
-    <img src="https://img.shields.io/github/stars/MADPANDA3D?style=social" alt="Stars" />
-  </a>
+  <strong>Founder · Systems Architect · U.S. Marine Corps Veteran · Cybersecurity Student</strong>
+  <br />
+  <sub>I turn scattered tools into owned, observable systems that do real work.</sub>
 </p>
 
 <p align="center">
-  <strong>CEO @ MADPANDA3D</strong> 🐼 | Marine Corps Veteran 🇺🇸 | Development Professional 💻 | Cybersecurity Student 🔐 | Hollywood, FL native
+  <a href="https://madpanda3d.com">
+    <img alt="Founder of MADPANDA3D" src="https://img.shields.io/badge/FOUNDER-MADPANDA3D-E11D48?style=for-the-badge&labelColor=0B1120" />
+  </a>
+  <img alt="U.S. Marine Corps Veteran" src="https://img.shields.io/badge/VETERAN-U.S._MARINE_CORPS-C6A15B?style=for-the-badge&labelColor=0B1120" />
+  <img alt="Cybersecurity Student" src="https://img.shields.io/badge/STUDY-CYBERSECURITY-22D3EE?style=for-the-badge&labelColor=0B1120" />
 </p>
 
 ---
 
-## 🌟 About Me
+```console
+leo@madpanda3d:~$ mission
+Build the system I could not find.
 
-I'm **Leo Lara**, founder and CEO of **MADPANDA3D** and the architect behind production systems that blend AI, automation, and full-stack engineering. As a **Marine Corps veteran**, I bring mission-critical discipline to every project. I built my career in Telecom—specializing in networking and break-fix repair—and now operate as a **solo developer supercharged by AI agents**, delivering enterprise-grade applications with the speed and agility of a startup. Currently pursuing **Cybersecurity studies** to deepen my expertise in secure system design. I'm from Hollywood, FL, and some of my passions include designing systems that solve real-world problems and helping veterans in any way I can.
+leo@madpanda3d:~$ operating_model
+AI expands execution bandwidth.
+Judgment, ownership, and verification stay human.
 
-My unique development approach combines deep technical expertise with a powerful AI-assisted workflow, enabling me to architect and deliver complete, production-ready systems across the full stack—from pixel-perfect React frontends to Docker-deployed infrastructure with live hosted endpoints.
+leo@madpanda3d:~$ status
+Founder mode: active.
+Systems: online.
+Work: compounding.
+```
 
----
+## `whoami`
 
-## 🚀 What I Build
+I did not arrive at software through a straight line.
 
-I don't just write code—I ship **production systems** that are automated, intelligent, and ready for real users. My work spans the entire development lifecycle, from initial architecture to deployment and ongoing operations.
+I spent four years as an **Aircraft Rescue Firefighter in the U.S. Marine Corps**, then moved into telecom emergency-response and break/fix work supporting T-Mobile. That path eventually led to nearly two years in an AWS engineering role.
 
-- 🎯 **Production-Grade SaaS Platforms** – Full-stack web applications with 100+ release cycles, clean UX, and robust backends
-- 🤖 **AI & Automation Infrastructure** – Comprehensive MCP server ecosystem with 300+ tools for vector databases, CRM, Discord, and media processing
-- ☁️ **Enterprise API Integration** – Deep integrations with GoHighLevel (269 tools), Discord, FFmpeg, and more
-- 🛠️ **DevOps & Production Hosting** – Docker containerization, CI/CD pipelines, Nginx proxy management, and VPS deployment
-- 🌐 **Full-Stack Web Development** – React 18, TypeScript, Node.js, Python, Java—whatever the project needs
-- 🎨 **Modern UI/UX** – Tailwind CSS, shadcn/ui, Framer Motion, responsive design, 3D viewers
+Every chapter taught me the same lesson:
 
----
+> A system is only impressive if it keeps working when conditions stop being ideal.
 
-## 💼 Featured Projects
+In early 2024, a 3D printer turned a long-running idea into **MADPANDA3D**. What began with 3D design and early commissions expanded into web development, Linux, cybersecurity, network defense, automation, private-cloud infrastructure, and agentic systems.
 
-Here are a few projects that showcase my ability to deliver complete, production-ready systems.
+Today I run MADPANDA3D as a veteran-owned technology agency and operate as a solo systems architect with an AI agent stack around me. I do not use AI to avoid thinking. I use it to increase execution bandwidth across research, design, engineering, QA, deployment, documentation, and operations—while keeping a human accountable at every important boundary.
 
-### 🎴 MAD Card Exchange - Production SaaS Platform
+I am also enrolled in **National University’s Cybersecurity program**. The deeper I go into security, infrastructure, business, and the human side of systems, the more convinced I become that the real work is integration: connecting the parts, making state visible, and leaving behind something another person can actually operate.
 
-A modern, visual-first trading card collection platform designed for speed and clarity. It helps collectors scan, identify, and manage their assets with powerful tools and a clean, responsive interface.
+## `system_architecture`
 
-**Key Features:**
-- AI-powered card scanning with guided framing (auto/manual modes)
-- Multi-TCG collection management with custom organization
-- 3D card viewer for rich inspection
-- Sealed pack inventory tracking
-- Value insights, trends, and achievement system
-- Exchange database for catalog discovery
+MADPANDA3D is not a collection of disconnected experiments. The long-term mission is one owned operating stack.
 
-**Tech Stack:** React 18, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion, Supabase (PostgreSQL, Auth, Storage), TanStack Query
+```mermaid
+flowchart TB
+    L["LEO / operator"] --> M["MADPANDA3D / one operating stack"]
 
-**Links:** [Public Repo](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC) | [101+ Releases](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC/releases)
+    M --> P["Products + marketplaces"]
+    M --> A["Agentic systems + MCP"]
+    M --> I["Private cloud + observability"]
+    M --> B["CRM + automation + client delivery"]
 
----
+    P --> K["Filesystem-first knowledge + memory"]
+    A --> K
+    I --> K
+    B --> K
 
-### 🧠 QDRANT-MCP - Enterprise Vector Database Infrastructure
+    classDef core fill:#0B1120,stroke:#E11D48,color:#FFFFFF,stroke-width:2px;
+    classDef lane fill:#111827,stroke:#22D3EE,color:#FFFFFF;
+    classDef knowledge fill:#111827,stroke:#F59E0B,color:#FFFFFF;
 
-A production-grade MCP server that turns a Qdrant vector database into a fully managed memory layer for AI agents. It includes over 50 tools for ingest, retrieval, quality control, and maintenance.
+    class L,M core;
+    class P,A,I,B lane;
+    class K knowledge;
+```
 
-**Key Features:**
-- Hosted endpoint with header authentication
-- Dry-run safety previews for all mutating operations
-- Bulk maintenance jobs with progress reporting
-- Semantic de-duplication and quality auditing
-- Multi-layer caching with TTL
-- Snapshot management and health checks
+## `active_systems`
 
-**Tech Stack:** Python 3.10+, FastAPI, Qdrant, FastEmbed/OpenAI, Docker
+Some of my most ambitious work is private by design. These descriptions show the problems I am solving without exposing the infrastructure behind them.
 
-**Links:** [Repository](https://github.com/MADPANDA3D/QDRANT-MCP) | **Live Endpoint:** `https://qdrant-mcp.madpanda3d.com/mcp`
+| System | Current mission | State |
+|---|---|---:|
+| **J.A.R.V.I.S. + KYBER** | A local-first agent stack combining voice, orchestration, memory, tools, and operator-visible sessions with a Linux-native desktop workbench. | `ACTIVE / PRIVATE` |
+| **Charter** | A captain-first South Florida marketplace bringing discovery, verified onboarding, bookings, payments, QR tickets, and secure transfers into one marine platform. | `LAUNCH-STAGE` |
+| **Home Lab + SOC/NOC** | A self-hosted command and observability plane with live telemetry, incident workflows, audit trails, approval gates, and provider-readiness views. | `OPERATIONAL` |
+| **MAD MCP Portal** | An authenticated connector control plane that lets agents discover and route governed tools, services, skills, playbooks, and support workflows. | `DEPLOYED` |
+| **MADPANDA Knowledge OS** | A filesystem-first system that turns business, academic, technical, and AI-conversation evidence into durable notes, source maps, journals, and scoped retrieval. | `OPERATIONAL` |
 
----
+## `selected_public_work`
 
-### 📊 GHL-MCP - Comprehensive CRM Automation
+| Project | What it demonstrates |
+|---|---|
+| **[QDRANT-MCP](https://github.com/MADPANDA3D/QDRANT-MCP)** | A managed vector-memory layer for agents with dry-run mutation previews, bulk maintenance, validation, quality controls, and authenticated hosted access. |
+| **[GHL-MCP](https://github.com/MADPANDA3D/GHL-MCP)** | 269+ documented tools across 19+ categories, with multi-tenant CRM routing, safe-mode writes, health checks, and self-tests. |
+| **[DISCORD-MCP](https://github.com/MADPANDA3D/DISCORD-MCP)** | A Java/Python automation service for moderated Discord operations, async jobs, scheduled audits, and confirm-gated actions. |
+| **[FFMPEG-MCP](https://github.com/MADPANDA3D/FFMPEG-MCP)** | Preset-only asynchronous media processing with validation, queues, signed downloads, templates, brand kits, and social exports. |
+| **[MAD Card Exchange](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC)** | A proprietary, visual-first collecting platform whose public showcase includes demos, screenshots, and [101 public releases](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC/releases). |
 
-An extensive MCP server that exposes over 269 tools for the GoHighLevel CRM platform. It enables deep automation across contacts, messaging, opportunities, calendars, e-commerce, and more.
+The public lab also includes **[HOSTINGER-MCP](https://github.com/MADPANDA3D/HOSTINGER-MCP)**, **[CF-MCP](https://github.com/MADPANDA3D/CF-MCP)**, **[GOOGLE-MCP](https://github.com/MADPANDA3D/GOOGLE-MCP)**, **[ARCH-KITTY-CONFIG](https://github.com/MADPANDA3D/ARCH-KITTY-CONFIG)**, and **[HYPRLAND-THEMES](https://github.com/MADPANDA3D/HYPRLAND-THEMES)**.
 
-**Key Features:**
-- 269+ tools across 19+ categories
-- Multi-tenant architecture with safe-mode writes
-- Auto-routing by location ID
-- Comprehensive health checks and self-tests
-- Contact management, messaging, opportunities, calendars
-- Email marketing, social media, invoices, payments
+## `engineering_doctrine`
 
-**Tech Stack:** TypeScript, Node.js 18+, Docker
+- **Own the stack.** Critical workflows should be understandable, observable, replaceable, and under operator control.
+- **AI needs boundaries.** Specialized agents get scoped tools, explicit routes, and human approval at high-risk edges.
+- **Reliability beats theater.** Dry runs, tests, health checks, logs, readback, rollback paths, and honest failure states are product features.
+- **Build from the root cause.** One fix at the shared boundary is better than patches scattered across every caller.
+- **Knowledge should compound.** Decisions and evidence belong in durable systems—not trapped inside one chat, dashboard, or person’s memory.
+- **Ship the smallest complete unit.** Working, verified, and maintainable beats impressive-looking complexity.
 
-**Links:** [Repository](https://github.com/MADPANDA3D/GHL-MCP)
+<details>
+<summary><strong>Toolbox // expand</strong></summary>
 
----
-
-### 💬 DISCORD-MCP - Multi-Language Production Service
-
-A sophisticated Discord automation server combining a Java Spring Boot core with a Python FastMCP transport layer. It provides a rich toolset for server management, moderation, and user interaction.
-
-**Key Features:**
-- Async job processing with progress tracking
-- Confirm-gated moderation tools (timeout, kick, ban, roles)
-- Channel, thread, and webhook management
-- Message operations with OCR/image analysis (OpenAI vision)
-- Automated daily audits with scheduling
-- Multi-tenant support with header authentication
-
-**Tech Stack:** Java 17 (Spring Boot, JDA), Python 3.10+ (FastMCP), Docker
-
-**Links:** [Repository](https://github.com/MADPANDA3D/DISCORD-MCP) | **Live Endpoint:** `https://discord--mcp.madpanda3d.com/mcp`
-
----
-
-### 🎬 FFMPEG-MCP - Media Processing Pipeline
-
-A preset-driven FFmpeg service for automated, asynchronous media processing. It is designed for marketing automation, supporting brand kits, templates, and batch exports for social media.
-
-**Key Features:**
-- Async job queues (RQ/Redis) with signed download URLs
-- Brand kit management with logo/text overlays
-- Video analysis with rubric scoring
-- Automated social ad rendering (9:16, 1:1, 4:5 formats)
-- Caption burn-in with highlight modes
-- Template system for marketing content
-- Batch exports and workflow chaining
-
-**Tech Stack:** Python 3.11+, FastAPI, FFmpeg, RQ, Redis, Docker
-
-**Links:** [Repository](https://github.com/MADPANDA3D/FFMPEG-MCP)
-
----
-
-## 💡 Technical Expertise
-
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>TypeScript · Python · Java · JavaScript · SQL · Bash</td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React 18 · Vite · Next.js · Tailwind CSS · shadcn/ui · Framer Motion · TanStack Query</td>
-  </tr>
-  <tr>
-    <td><strong>Backend & APIs</strong></td>
-    <td>Node.js · FastAPI · Spring Boot · Express · REST APIs · SSE · WebSockets</td>
-  </tr>
-  <tr>
-    <td><strong>AI & Automation</strong></td>
-    <td>MCP Server Development · Vector Databases (Qdrant) · Embeddings · LLM Orchestration · N8N Workflows</td>
-  </tr>
-  <tr>
-    <td><strong>Databases</strong></td>
-    <td>PostgreSQL (Supabase) · Redis · Qdrant · S3-compatible Storage</td>
-  </tr>
-  <tr>
-    <td><strong>DevOps & Cloud</strong></td>
-    <td>Docker · CI/CD (GitHub Actions) · Nginx Proxy Manager · VPS Hosting (Hostinger) · Vercel · Railway</td>
-  </tr>
-</table>
-
----
-
-## 📈 By The Numbers
-
-- 🏗️ **20 repositories** (11 public, 9 private)
-- 🚀 **101+ releases** on flagship SaaS platform
-- 🔧 **300+ MCP tools** across ecosystem
-- 🌐 **5+ hosted production services** with live endpoints
-- 💼 **269 GoHighLevel API tools** integrated
-- 🧠 **50+ Qdrant vector database tools** deployed
-- 💻 **Multi-language expertise** (TypeScript, Python, Java, JavaScript)
-
----
-
-## 🔭 Current Focus
-
-- 📝 **MAD Card Exchange** – Ongoing feature development and scaling
-- 🤖 **MCP Infrastructure** – Expanding hosted service offerings
-- 🛡️ **JARVIS Hybrid AI System** – Multi-agent development pipeline
-- 💻 **Web Development & Automations** – Custom solutions for clients
-- 🎯 **Open to Contract Work** – Available for full-stack and AI automation projects
-
----
-
-## 🤝 Let's Build Together
-
-I am currently **available for contract and freelance opportunities**. If you are looking for a developer who can deliver complete, production-ready systems with speed and precision, let's talk.
-
-**I am most interested in:**
-- Full-stack web and SaaS application development
-- Custom AI/automation systems and agentic workflows
-- MCP server development and enterprise API integration
-- Production deployment, DevOps, and infrastructure management
-- React/TypeScript frontend development
-- Python/Node.js backend development
-
----
-
-## 📫 How to Reach Me
+<br />
 
 <p>
-  ✉️ Email: <a href="mailto:LeoLara@madpanda3d.com">LeoLara@madpanda3d.com</a><br/>
-  💬 Discord: <a href="https://discord.gg/madpanda3d">@MADPANDA3D</a><br/>
-  🔗 LinkedIn: <a href="https://www.linkedin.com/in/leonardo-lara-14444ab5">Leonardo Lara</a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
 </p>
 
----
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+</p>
 
-## ⚡ Fun Fact
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" />
+  <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+</p>
 
-When I'm not coding, I'm building networks and working on my **home cloud infrastructure**—over **180TB of storage** ready to handle anything I throw at it 🖥️💾. Because why rent cloud storage when you can build your own datacenter? 🚀
+<p>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" />
+  <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" />
+</p>
 
----
+</details>
+
+## `open_channel`
+
+I work best on problems that cross boundaries:
+
+- product + automation
+- AI agents + governed tools
+- software + infrastructure
+- CRM + web + operations
+- private cloud + observability
+- scattered knowledge + one source of truth
+
+I especially care about helping small businesses and veteran entrepreneurs gain ownership of their technology instead of inheriting another pile of subscriptions.
+
+If your current stack is **five tools, three spreadsheets, two automations, and no trusted source of truth**, that is exactly my kind of problem.
 
 <p align="center">
-  <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=316,fit=crop,q=95/dJo56xnDoJCnbgxg/official-logo-mxBMZGQ8Owc8p2M2.jpeg" width="120" alt="MADPANDA3D Logo" /><br/>
-  <em>Crafting solutions with <strong>MADNESS & PANDA POWER</strong></em> 🐼
+  <a href="mailto:LeoLara@madpanda3d.com">
+    <img alt="Start a conversation" src="https://img.shields.io/badge/START_A_CONVERSATION-EMAIL-E11D48?style=for-the-badge&labelColor=0B1120&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://madpanda3d.com">
+    <img alt="Explore MADPANDA3D" src="https://img.shields.io/badge/EXPLORE-MADPANDA3D-22D3EE?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/leonardo-lara-14444ab5">
+    <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&labelColor=0B1120&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <code>BUILD THE SYSTEM // OBSERVE THE SYSTEM // OWN THE SYSTEM</code>
+  <br />
+  <sub>MADNESS, DISCIPLINE & PANDA POWER.</sub>
 </p>
