@@ -1,189 +1,350 @@
-<pre align="center">
-█   █  ███  ████  ████   ███  █   █ ████   ███  ████  ████
-██ ██ █   █ █   █ █   █ █   █ ██  █ █   █ █   █     █ █   █
-█ █ █ █████ █   █ ████  █████ █ █ █ █   █ █████  ███  █   █
-█   █ █   █ █   █ █     █   █ █  ██ █   █ █   █     █ █   █
-█   █ █   █ ████  █     █   █ █   █ ████  █   █ ████  ████
+<p align="center">
+  <img src="./assets/mp3d-ascii-boot.gif" width="100%" alt="Animated MADPANDA3D ASCII terminal boot sequence" />
+</p>
 
-        SYSTEMS ONLINE // HUMAN AT THE CONTROLS
-</pre>
-
-<h1 align="center">Leo Lara</h1>
+<h1 align="center">Leo Lara // MADPANDA3D</h1>
 
 <p align="center">
-  <strong>Founder · Systems Architect · U.S. Marine Corps Veteran · Cybersecurity Student</strong>
-  <br />
-  <sub>I turn scattered tools into owned, observable systems that do real work.</sub>
+  <strong>Founder · Systems Builder · Linux Operator · AI Infrastructure Engineer</strong><br/>
+  <em>I build the whole machine—from bare metal and private cloud to local models, agent orchestration, production software, and the business systems around it.</em>
 </p>
 
 <p align="center">
-  <a href="https://madpanda3d.com">
-    <img alt="Founder of MADPANDA3D" src="https://img.shields.io/badge/FOUNDER-MADPANDA3D-E11D48?style=for-the-badge&labelColor=0B1120" />
-  </a>
-  <img alt="U.S. Marine Corps Veteran" src="https://img.shields.io/badge/VETERAN-U.S._MARINE_CORPS-C6A15B?style=for-the-badge&labelColor=0B1120" />
-  <img alt="Cybersecurity Student" src="https://img.shields.io/badge/STUDY-CYBERSECURITY-22D3EE?style=for-the-badge&labelColor=0B1120" />
+  <a href="https://madpanda3d.com"><img alt="Website" src="https://img.shields.io/badge/MADPANDA3D.COM-05080D?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" /></a>
+  <a href="https://github.com/MADPANDA3D"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-05080D?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+  <a href="https://www.linkedin.com/in/leonardo-lara-14444ab5"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-05080D?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+  <a href="mailto:LeoLara@madpanda3d.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-05080D?style=for-the-badge&logo=gmail&logoColor=FF2740" /></a>
+</p>
+
+<p align="center">
+  <img alt="EndeavourOS" src="https://img.shields.io/badge/DAILY_DRIVER-EndeavourOS-7F7FFF?style=flat-square&logo=endeavouros&logoColor=white" />
+  <img alt="Hyprland" src="https://img.shields.io/badge/COMPOSITOR-Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=05080D" />
+  <img alt="Self Hosted" src="https://img.shields.io/badge/CLOUD-Self--Hosted-22D3EE?style=flat-square&logo=proxmox&logoColor=05080D" />
+  <img alt="Local AI" src="https://img.shields.io/badge/AI-Local--First-FF2740?style=flat-square&logo=ollama&logoColor=white" />
+  <img alt="Veteran Owned" src="https://img.shields.io/badge/COMPANY-Veteran--Owned-FFFFFF?style=flat-square&logoColor=05080D" />
 </p>
 
 ---
 
-```console
-leo@madpanda3d:~$ mission
-Build the system I could not find.
+## I build systems that still work after the demo
 
-leo@madpanda3d:~$ operating_model
-AI expands execution bandwidth.
-Judgment, ownership, and verification stay human.
+Most developer profiles are inventories of tools. Mine is a map of systems I have built, integrated, deployed, broken, repaired, secured, monitored, and learned well enough to own.
 
-leo@madpanda3d:~$ status
-Founder mode: active.
-Systems: online.
-Work: compounding.
+I am the founder and CEO of **MADPANDA3D**, a veteran-owned technology company. My work crosses hardware, Linux, private cloud, local AI, agentic automation, full-stack product engineering, observability, cybersecurity, and business operations. I am comfortable moving from a rack and an HBA to a kernel log, from a model router to a React interface, and from a customer problem to the production system that solves it.
+
+> **My lane is the space between disciplines—the part where somebody has to understand how all of the pieces become one dependable operating system.**
+
+```text
+leo@madpanda:~$ whoami
+Leo Lara — founder, builder, operator, and relentless systems student.
+
+leo@madpanda:~$ mission
+Own the stack. Reduce hidden dependencies. Automate with accountability.
+Build useful things. Leave proof.
 ```
 
-## `whoami`
+## The path here
 
-I did not arrive at software through a straight line.
+My career has repeatedly placed me where failure has a real cost.
 
-I spent four years as an **Aircraft Rescue Firefighter in the U.S. Marine Corps**, then moved into telecom emergency-response and break/fix work supporting T-Mobile. That path eventually led to nearly two years in an AWS engineering role.
+- **United States Marine Corps:** four years as an Aircraft Rescue Firefighter with MWSS-172 in Okinawa—training, readiness, teamwork, and calm execution when the situation is not theoretical.
+- **Telecommunications:** Tiger Team field work supporting T-Mobile across Missouri, Illinois, and St. Louis—network troubleshooting, emergency response, break/fix repair, and restoring service under pressure.
+- **Cloud engineering:** nearly two years in an AWS engineering environment in Columbus, learning how infrastructure, scale, process, and operational discipline meet.
+- **MADPANDA3D:** founded in January 2024 around 3D printing and design, then expanded into software, AI infrastructure, Linux, automation, websites, private cloud, and business systems.
+- **Cybersecurity:** currently deepening the security side of the stack through formal Cybersecurity studies at National University and continuous hands-on lab work.
 
-Every chapter taught me the same lesson:
+That history is why I do not separate software from operations, security from usability, or automation from responsibility.
 
-> A system is only impressive if it keeps working when conditions stop being ideal.
-
-In early 2024, a 3D printer turned a long-running idea into **MADPANDA3D**. What began with 3D design and early commissions expanded into web development, Linux, cybersecurity, network defense, automation, private-cloud infrastructure, and agentic systems.
-
-Today I run MADPANDA3D as a veteran-owned technology agency and operate as a solo systems architect with an AI agent stack around me. I do not use AI to avoid thinking. I use it to increase execution bandwidth across research, design, engineering, QA, deployment, documentation, and operations—while keeping a human accountable at every important boundary.
-
-I am also enrolled in **National University’s Cybersecurity program**. The deeper I go into security, infrastructure, business, and the human side of systems, the more convinced I become that the real work is integration: connecting the parts, making state visible, and leaving behind something another person can actually operate.
-
-## `system_architecture`
-
-MADPANDA3D is not a collection of disconnected experiments. The long-term mission is one owned operating stack.
+## The system at a glance
 
 ```mermaid
 flowchart TB
-    L["LEO / operator"] --> M["MADPANDA3D / one operating stack"]
+    Leo["Leo / Human authority"] --> O["Odysseus / Authenticated orchestration plane"]
 
-    M --> P["Products + marketplaces"]
-    M --> A["Agentic systems + MCP"]
-    M --> I["Private cloud + observability"]
-    M --> B["CRM + automation + client delivery"]
+    subgraph AI["Self-hosted AI and agent systems"]
+        O --> J["JARVIS / Warm local Qwen brain on Ollama"]
+        O --> W["Workstation / Whisper + Chatterbox + Codex"]
+        O --> H["Gordon / Governed business operator"]
+        O --> K["Knowledge OS / Chroma + FastEmbed + Obsidian"]
+    end
 
-    P --> K["Filesystem-first knowledge + memory"]
-    A --> K
-    I --> K
-    B --> K
+    subgraph CLOUD["Private cloud"]
+        N["Nimbus / Proxmox"] --> T["TrueNAS / HBA-backed storage"]
+        T --> I["Immich"]
+        T --> C["Nextcloud"]
+    end
 
-    classDef core fill:#0B1120,stroke:#E11D48,color:#FFFFFF,stroke-width:2px;
-    classDef lane fill:#111827,stroke:#22D3EE,color:#FFFFFF;
-    classDef knowledge fill:#111827,stroke:#F59E0B,color:#FFFFFF;
+    subgraph PRODUCTS["Products and control surfaces"]
+        P1["Charter"]
+        P2["MAD Card Exchange"]
+        P3["MAD MCP Portal"]
+        P4["SOC / NOC Wallboard"]
+        P5["MADPANDA3D.com"]
+    end
 
-    class L,M core;
-    class P,A,I,B lane;
-    class K knowledge;
+    OBS["Grafana · Prometheus · Loki · Alertmanager · Alloy"] -. observability .-> AI
+    OBS -. observability .-> CLOUD
+    O --> PRODUCTS
 ```
 
-## `active_systems`
+## I run my own cloud and model cluster
 
-Some of my most ambitious work is private by design. These descriptions show the problems I am solving without exposing the infrastructure behind them.
+This is not a diagram I made for a portfolio. It is an active, evolving home-lab environment with dedicated compute roles, storage, voice, retrieval, orchestration, security boundaries, and observability.
 
-| System | Current mission | State |
-|---|---|---:|
-| **J.A.R.V.I.S. + KYBER** | A local-first agent stack combining voice, orchestration, memory, tools, and operator-visible sessions with a Linux-native desktop workbench. | `ACTIVE / PRIVATE` |
-| **Charter** | A captain-first South Florida marketplace bringing discovery, verified onboarding, bookings, payments, QR tickets, and secure transfers into one marine platform. | `LAUNCH-STAGE` |
-| **Home Lab + SOC/NOC** | A self-hosted command and observability plane with live telemetry, incident workflows, audit trails, approval gates, and provider-readiness views. | `OPERATIONAL` |
-| **MAD MCP Portal** | An authenticated connector control plane that lets agents discover and route governed tools, services, skills, playbooks, and support workflows. | `DEPLOYED` |
-| **MADPANDA Knowledge OS** | A filesystem-first system that turns business, academic, technical, and AI-conversation evidence into durable notes, source maps, journals, and scoped retrieval. | `OPERATIONAL` |
+| Layer | What I operate |
+| --- | --- |
+| **MADPANDA workstation** | Ryzen 9 7900X, 12 cores / 24 threads, 61 GiB RAM, RTX 3060 12 GB, encrypted Btrfs/NVMe storage, EndeavourOS, Hyprland, and a multi-monitor Wayland environment. It also runs local Whisper STT, on-demand Chatterbox Turbo TTS, knowledge synchronization, and isolated Codex work. |
+| **Nimbus private cloud** | X99 Proxmox host with 28 hardware threads and 188 GiB RAM. An HBA-backed TrueNAS VM receives 8 vCPU / 64 GiB and owns the bulk-storage plane, Immich photo/video workflows, Nextcloud, and NAS services. |
+| **JARVIS compute** | Dedicated GPU-enabled LXC with 12 CPU cores, 64 GB RAM, an RTX 3060 12 GB, Ollama, and a warm local Qwen 3.5 model serving the foreground Jarvis brain. |
+| **Odysseus** | Lightweight orchestration node that owns authenticated sessions, the voice UI, policy, task lifecycle, durable events, artifacts, approvals, and Chroma-backed retrieval. |
+| **Gordon / Hermes** | A separately governed Ubuntu agent host running under an unprivileged service account. Gordon acts as an accountable business operator and can coordinate bounded specialist agents behind explicit permissions. |
+| **Observability plane** | Grafana, Prometheus, Loki, Alertmanager, Alloy, blackbox probes, node metrics, and a custom read-only SOC/NOC wallboard for systems, sites, incidents, obligations, and service health. |
 
-## `selected_public_work`
+Nimbus is a working local-first cloud baseline under active reliability hardening. I document failure modes and revision paths instead of overstating readiness.
 
-| Project | What it demonstrates |
-|---|---|
-| **[QDRANT-MCP](https://github.com/MADPANDA3D/QDRANT-MCP)** | A managed vector-memory layer for agents with dry-run mutation previews, bulk maintenance, validation, quality controls, and authenticated hosted access. |
-| **[GHL-MCP](https://github.com/MADPANDA3D/GHL-MCP)** | 269+ documented tools across 19+ categories, with multi-tenant CRM routing, safe-mode writes, health checks, and self-tests. |
-| **[DISCORD-MCP](https://github.com/MADPANDA3D/DISCORD-MCP)** | A Java/Python automation service for moderated Discord operations, async jobs, scheduled audits, and confirm-gated actions. |
-| **[FFMPEG-MCP](https://github.com/MADPANDA3D/FFMPEG-MCP)** | Preset-only asynchronous media processing with validation, queues, signed downloads, templates, brand kits, and social exports. |
-| **[MAD Card Exchange](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC)** | A proprietary, visual-first collecting platform whose public showcase includes demos, screenshots, and [101 public releases](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC/releases). |
+### The active local-AI path
 
-The public lab also includes **[HOSTINGER-MCP](https://github.com/MADPANDA3D/HOSTINGER-MCP)**, **[CF-MCP](https://github.com/MADPANDA3D/CF-MCP)**, **[GOOGLE-MCP](https://github.com/MADPANDA3D/GOOGLE-MCP)**, **[ARCH-KITTY-CONFIG](https://github.com/MADPANDA3D/ARCH-KITTY-CONFIG)**, and **[HYPRLAND-THEMES](https://github.com/MADPANDA3D/HYPRLAND-THEMES)**.
+```text
+voice or chat
+    ↓
+Whisper speech recognition on the workstation
+    ↓
+Odysseus authentication, session state, policy, and routing
+    ↓
+Qwen 3.5 on the dedicated JARVIS/Ollama compute node
+    ↓
+governed local tools, Codex work, or approval-aware agent delegation
+    ↓
+Chatterbox Turbo speech synthesis with progressive PCM playback
+```
 
-## `engineering_doctrine`
+The knowledge layer is filesystem-first: curated Obsidian/Markdown remains canonical, while Chroma and CPU FastEmbed provide derived retrieval. A July 2026 governed snapshot contained **2,781 sources and 10,849 retrieval chunks**. The point is not the count; the point is provenance, review gates, reproducibility, and keeping derived memory subordinate to source truth.
 
-- **Own the stack.** Critical workflows should be understandable, observable, replaceable, and under operator control.
-- **AI needs boundaries.** Specialized agents get scoped tools, explicit routes, and human approval at high-risk edges.
-- **Reliability beats theater.** Dry runs, tests, health checks, logs, readback, rollback paths, and honest failure states are product features.
-- **Build from the root cause.** One fix at the shared boundary is better than patches scattered across every caller.
-- **Knowledge should compound.** Decisions and evidence belong in durable systems—not trapped inside one chat, dashboard, or person’s memory.
-- **Ship the smallest complete unit.** Working, verified, and maintainable beats impressive-looking complexity.
+## AI engineering beyond the prompt box
+
+I work across the full AI application path: model serving, speech, context, retrieval, tool protocols, agents, product interfaces, security boundaries, evaluation, and operations.
+
+| Layer | Hands-on work |
+| --- | --- |
+| **Local inference** | Ollama, Qwen-family models, GPU placement, warm-model behavior, context limits, prompt templates, structured-output testing, model lifecycle, and idle VRAM release. |
+| **Agent orchestration** | Model Context Protocol, FastMCP, tool catalogs, multi-agent routing, concurrent workers, bounded context envelopes, task steering, approvals, cancellation, and durable event replay. |
+| **Voice systems** | Whisper STT, Chatterbox Turbo TTS, cloned-voice pipelines, PCM streaming, browser playback, interruption semantics, session state, and GPU-on-demand speech services. |
+| **Retrieval and memory** | Qdrant, Chroma, FastEmbed, embeddings, semantic search, quality audits, deduplication, snapshot workflows, source ledgers, and filesystem-first knowledge governance. |
+| **AI-assisted engineering** | OpenAI Codex, Claude, Gemini, Manus, local models, task-specific agents, review gates, and evidence-backed handoffs across large private workspaces. |
+| **Safety and reliability** | Read-only defaults, dry runs, confirm-gated mutations, least-privilege service accounts, mounted secrets, event IDs, bounded retries, rollback archives, hash manifests, and regression suites. |
+
+### Systems I am building around that stack
+
+| System | What it proves |
+| --- | --- |
+| **J.A.R.V.I.S.** | A local-first conversational partner with a warm self-hosted brain, voice, governed knowledge, concurrent background workers, and visible task activity. |
+| **Odysseus** | The authenticated operating boundary for voice, sessions, orchestration, approvals, artifacts, replay, and worker policy. |
+| **KYBER** | A Tauri/Rust/React Linux workbench for serious agent interaction, secure key handling, local voice, session discovery, and operator control; its current validation includes 211 JavaScript tests and 181 Rust tests. |
+| **Gordon / Hermes** | A permission-aware business operator capable of leading bounded specialist-agent teams without inheriting unrestricted infrastructure access. |
+| **MAD MCP Portal** | A self-hosted connector control plane that organizes tools, services, skills, playbooks, authentication, and governed access to business/infrastructure capabilities. |
+| **Codex Voice** | A local Codex companion with an observable voice/session runtime, WebSocket event timeline, protected controls, and a Three.js presence interface. |
+| **Knowledge OS** | An Obsidian-backed operating memory spanning engineering, business, academics, journals, sources, ledgers, and governed retrieval. |
+| **Revenue OS** | A developing business execution layer that connects structured state, products, campaigns, fulfillment, measurement, and explicit approval gates. |
+
+## Linux is one of the systems I build
+
+My current daily driver is **EndeavourOS**, built on the Arch ecosystem, running **Hyprland on Wayland** through a custom HyDE environment called **MADPANDA Dark Zen**.
+
+I do not “rice” Linux and stop at screenshots. I debug compositor state, repair plugin ABI drift, write recovery services, build installers, test restore paths, and keep the environment reproducible.
+
+- Custom EWW bars, widgets, menus, lock surfaces, and monitor-aware layouts
+- Hyprland keybindings, workspace routing, hotplug/sleep recovery, and HyprPM plugin repair
+- A materially patched Rust/GTK4 layer-shell dock with per-monitor workspace state
+- AWWW wallpaper orchestration across mixed landscape and portrait displays
+- Kitty, Zsh, Starship, Fastfetch, Dolphin, Rofi/Hyprlauncher, PipeWire, and Wayland-native utilities
+- systemd services and timers for automation, backup, RGB, runtime repair, and health checks
+- pacman/yay workflows, AUR inspection, ArchISO builds, reproducible installers, and rollback-aware package changes
+- LUKS/LVM and LUKS/Btrfs systems, GRUB, dracut, Timeshift restore tooling, firewalld, and NVIDIA/Wayland diagnostics
+- Docker GPU services, Proxmox VMs/LXCs, TrueNAS Apps, and hardened Ubuntu workers
+
+### Distribution experience
+
+| Environment | Real use |
+| --- | --- |
+| **EndeavourOS** | Current Arch-based rolling daily driver: Hyprland/Wayland, pacman/yay, Docker, EWW, Kitty, systemd, Timeshift, firewalld, Tailscale, and cryptsetup. |
+| **Arch Linux** | Built and operated a fully encrypted bare-metal system using LUKS/LVM, pacman, PipeWire, SDDM, Plasma, Fluxbox, Hyprland, and GRUB. |
+| **Arch + BlackArch tooling** | Integrated BlackArch repositories, resolved package conflicts, produced a verified bootable custom Arch/BlackArch ISO with `archiso`, and built an encrypted persistent USB lab system. |
+| **Ubuntu 24.04** | WSL/Docker development and current server operation, including a hardened private worker with an unprivileged account and narrow service policy. |
+| **Proxmox VE / TrueNAS** | Operational virtualization, VM/LXC, storage, application, GPU-service, and private-cloud administration. |
+
+> A real shout-out to the **EndeavourOS**, **Arch**, and **Hyprland** communities. My workstation is proof that Linux can be a serious engineering platform, an operations console, and a deeply personal interface at the same time.
+
+Public Linux work: [ARCH-KITTY-CONFIG](https://github.com/MADPANDA3D/ARCH-KITTY-CONFIG) · [HYPRLAND-THEMES](https://github.com/MADPANDA3D/HYPRLAND-THEMES)
+
+## Products, platforms, and operating systems
+
+| Build | Purpose | Core engineering |
+| --- | --- | --- |
+| **Charter** | Captain-first South Florida luxury boat-charter marketplace with verified provider onboarding, bookings, payments, QR tickets, and secure ticket transfer. Its browser-ready branch currently clears 388 smoke checks. | React, TypeScript, Vite, Express, Tailwind, Framer Motion, Supabase/Postgres, Playwright, Vitest |
+| **MAD Card Exchange** | Visual-first trading-card collection platform with scanning, cataloging, collection workflows, valuation views, sealed inventory, and 3D inspection. | React, TypeScript, Vite, Tailwind, shadcn/ui, Framer Motion, Supabase, TanStack Query |
+| **MADPANDA3D.com** | Animation-forward public company site and proof surface for the systems, services, and products behind the brand. | React 19, TypeScript, Vite, GSAP, Framer Motion, Three.js |
+| **Home Lab SOC/NOC** | Read-only operator wallboard for service health, sites, infrastructure, incidents, obligations, telemetry, and deliberately gated actions. | React 19, TypeScript, Vite, Fastify, SQLite, Three.js, Grafana ecosystem |
+| **MAD MCP Portal** | Governed connector and tool control plane for a large MCP/service ecosystem, with an authenticated broker, service profiles, playbooks, approval tickets, and 252-test validation. | Node.js, Fastify, React, Vite, Supabase/Postgres, GoTrue, WebSockets, Docker, Nginx |
+| **MADPANDA Knowledge OS** | Filesystem-first company memory and evidence system spanning projects, business, school, journals, ledgers, sources, and AI retrieval. | Obsidian, Markdown, FastEmbed, Chroma, Qdrant tooling, validators, source maps, review gates |
+| **Client Ops Dashboard** | Business operations surface for CRM activity, audit history, calendars, pipeline synchronization, cache state, and client delivery visibility. | React, TypeScript, tRPC, Drizzle, MySQL, automated deployment validation |
+
+## Public engineering proof
+
+These repositories show different parts of the operating range—from AI memory and CRM automation to media pipelines and Linux desktop engineering.
+
+| Repository | What is inside |
+| --- | --- |
+| [**QDRANT-MCP**](https://github.com/MADPANDA3D/QDRANT-MCP) | Python/FastMCP memory infrastructure with ingest, retrieval, semantic deduplication, audits, snapshots, caching, health checks, and dry-run-safe maintenance—184 commits and 44 releases in the public repository. |
+| [**GHL-MCP**](https://github.com/MADPANDA3D/GHL-MCP) | TypeScript/Node integration surface for GoHighLevel with **269+ tools across 19+ categories**, multi-location routing, health checks, and guarded write behavior. |
+| [**DISCORD-MCP**](https://github.com/MADPANDA3D/DISCORD-MCP) | Java Spring Boot + Python FastMCP service for Discord operations, moderation, async jobs, scheduling, OCR/vision workflows, and confirm-gated destructive actions—98 commits and 8 releases publicly. |
+| [**FFMPEG-MCP**](https://github.com/MADPANDA3D/FFMPEG-MCP) | Preset-driven Python/FastMCP media automation with FFmpeg, Redis/RQ, signed delivery, branded templates, captions, batch exports, analysis, and asynchronous jobs. |
+| [**MAD-CARD-EXCHANGE-PUBLIC**](https://github.com/MADPANDA3D/MAD-CARD-EXCHANGE-PUBLIC) | Public proof archive for the flagship card platform, including a **101-release** product history. |
+| [**ARCH-KITTY-CONFIG**](https://github.com/MADPANDA3D/ARCH-KITTY-CONFIG) | Dark Zen Kitty/Zsh/Starship/Fastfetch kit and a tested, read-only AUR incident-triage utility. |
+| [**HYPRLAND-THEMES**](https://github.com/MADPANDA3D/HYPRLAND-THEMES) | Guided Dark Zen installer for Arch-like Hyprland systems with workstation/laptop profiles and restore helpers. |
+| [**HOSTINGER-MCP**](https://github.com/MADPANDA3D/HOSTINGER-MCP) · [**CF-MCP**](https://github.com/MADPANDA3D/CF-MCP) · [**GOOGLE-MCP**](https://github.com/MADPANDA3D/GOOGLE-MCP) | Infrastructure and service connectors that extend the same governed tool philosophy across hosting, Cloudflare, and Google workflows. |
+
+## I also build the business around the software
+
+MADPANDA3D is where the engineering meets real business operations. I work across discovery, architecture, implementation, deployment, client communication, automation, and ongoing ownership.
+
+- Full-stack websites, SaaS products, portals, dashboards, and internal tools
+- GoHighLevel CRM architecture, lead pipelines, contacts, opportunities, messaging, calendars, invoicing, and reporting
+- n8n and API-driven business automation
+- SEO, AEO/GEO, content systems, funnels, analytics, and conversion infrastructure
+- Client onboarding, operating ledgers, approval workflows, recurring reporting, and evidence-backed delivery
+- AI-assisted content and operations with human review gates
+- VPS, Docker, Nginx, Cloudflare, DNS, certificates, private networking, and deployment runbooks
+- Brand systems, 3D design, media pipelines, and marketing assets when the product needs more than code
+
+The business lesson is the same as the engineering lesson: a tool is not a system until ownership, state, failure modes, and the next responsible action are clear.
+
+## Engineering surface
 
 <details>
-<summary><strong>Toolbox // expand</strong></summary>
+<summary><strong>Expand the technical stack</strong></summary>
 
-<br />
+### Languages
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FFD43B)
+![Rust](https://img.shields.io/badge/Rust-111827?style=flat-square&logo=rust&logoColor=FFFFFF)
+![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Bash](https://img.shields.io/badge/Bash-111827?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=1572B6)
 
-<p>
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" />
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-</p>
+### Application engineering
 
-<p>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" />
-  <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
-</p>
+![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-111827?style=flat-square&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-111827?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Three.js](https://img.shields.io/badge/Three.js-111827?style=flat-square&logo=threedotjs&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111827?style=flat-square&logo=springboot&logoColor=6DB33F)
+![Tauri](https://img.shields.io/badge/Tauri-111827?style=flat-square&logo=tauri&logoColor=24C8DB)
 
-<p>
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" />
-  <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" />
-</p>
+React · Vite · Next.js · Tailwind CSS · shadcn/ui · Framer Motion · GSAP · Three.js · TanStack Query · Node.js · Fastify · Express · FastAPI · Spring Boot · Tauri · REST · WebSockets · SSE · MCP
+
+### Data, AI, and automation
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-111827?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Redis](https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis&logoColor=FF4438)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=FFFFFF)
+![n8n](https://img.shields.io/badge/n8n-111827?style=flat-square&logo=n8n&logoColor=EA4B71)
+
+PostgreSQL · Supabase · SQLite · Redis · Qdrant · Chroma · FastEmbed · Ollama · Qwen · Whisper · Chatterbox Turbo · OpenAI/Codex · Claude · Gemini · n8n · GoHighLevel
+
+### Infrastructure and operations
+
+![Linux](https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624)
+![Arch Linux](https://img.shields.io/badge/Arch-111827?style=flat-square&logo=archlinux&logoColor=1793D1)
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED)
+![Proxmox](https://img.shields.io/badge/Proxmox-111827?style=flat-square&logo=proxmox&logoColor=E57000)
+![TrueNAS](https://img.shields.io/badge/TrueNAS-111827?style=flat-square&logo=truenas&logoColor=0095D5)
+![NGINX](https://img.shields.io/badge/NGINX-111827?style=flat-square&logo=nginx&logoColor=009639)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-111827?style=flat-square&logo=cloudflare&logoColor=F38020)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF)
+
+EndeavourOS · Arch · Ubuntu · Hyprland · Wayland · systemd · Docker/Compose · Proxmox · TrueNAS · Nginx · Cloudflare · Tailscale · GitHub Actions · Vercel · VPS operations · Grafana · Prometheus · Loki · Alertmanager · Alloy
+
+### Quality and security
+
+Playwright · Vitest · Pytest · JUnit · API contract tests · browser acceptance · smoke gates · secret scanning · dependency audits · container scanning · least privilege · dry runs · approval gates · hash manifests · rollback plans
 
 </details>
 
-## `open_channel`
+## How I engineer
 
-I work best on problems that cross boundaries:
+1. **Start with source truth.** A dashboard is a view; the ledger, runtime, filesystem, or authoritative API owns the state.
+2. **Make dangerous actions deliberate.** Read-only by default, dry-run when possible, confirmation and scope when mutation is necessary.
+3. **Build rollback before bravado.** Backups, manifests, bounded changes, validation, and a known way home.
+4. **Treat observability as part of the product.** Health, events, logs, evidence, and failure states should be visible.
+5. **Use AI as force multiplication, not borrowed credibility.** Agents can research, implement, test, and review; I remain responsible for architecture, permissions, truth, and the result.
+6. **Own the handoff.** The work is not finished until another human—or tomorrow's version of me—can understand and operate it.
 
-- product + automation
-- AI agents + governed tools
-- software + infrastructure
-- CRM + web + operations
-- private cloud + observability
-- scattered knowledge + one source of truth
+## What I am focused on now
 
-I especially care about helping small businesses and veteran entrepreneurs gain ownership of their technology instead of inheriting another pile of subscriptions.
+- Bringing **Charter** through launch-stage acceptance and operational hardening
+- Advancing the **JARVIS + Odysseus** voice-first, concurrent-agent operating model
+- Expanding governed **MCP infrastructure** and the MAD MCP Portal
+- Hardening **Nimbus** private-cloud reliability, backup, and observability
+- Building **Gordon** into a safe, accountable business operator
+- Continuing formal **cybersecurity** education and applying it to real systems
+- Helping veteran-owned and small businesses replace scattered tools with one practical operating stack
 
-If your current stack is **five tools, three spreadsheets, two automations, and no trusted source of truth**, that is exactly my kind of problem.
+## The statement
+
+I am not claiming to know every language, every model, or every layer better than a lifelong specialist in that one layer.
+
+I am claiming something different—and I have the systems to prove it:
+
+> **I can take an idea from the physical machine to the operating system, from the model and data layer to the interface, from deployment to observability, and from technical capability to business value—without losing responsibility between the layers.**
+
+If your organization needs somebody who can speak with leadership, inspect a kernel log, architect an agent system, ship the product, deploy it, instrument it, and explain the risks in plain language, we should talk.
 
 <p align="center">
-  <a href="mailto:LeoLara@madpanda3d.com">
-    <img alt="Start a conversation" src="https://img.shields.io/badge/START_A_CONVERSATION-EMAIL-E11D48?style=for-the-badge&labelColor=0B1120&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://madpanda3d.com">
-    <img alt="Explore MADPANDA3D" src="https://img.shields.io/badge/EXPLORE-MADPANDA3D-22D3EE?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/leonardo-lara-14444ab5">
-    <img alt="Connect on LinkedIn" src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&labelColor=0B1120&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="mailto:LeoLara@madpanda3d.com"><strong>LeoLara@madpanda3d.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://madpanda3d.com"><strong>madpanda3d.com</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://discord.gg/madpanda3d"><strong>Discord</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/leonardo-lara-14444ab5"><strong>LinkedIn</strong></a>
 </p>
 
+<details>
+<summary><strong>The MP3D mark in pure ASCII</strong></summary>
+
+```text
+     .+######+            .++#####+.
+   +###+....+##+++++.+++++##+....+###.
+  +##+     .+##############+.      +##.
+  ##+    .+###################+     ##+
+  ###.  +#######################.  .##.      ##          ##  ##########  ##########  ########
+  .+##.+#########################+.##+       ####      ####  ##      ##          ##  ##     ##
+    ..+###+.++#############+.++###+.         ## ##    ## ##  ##      ##         ##   ##      ##
+     +##+      +########+.     .+##+         ##  ##  ##  ##  ##########      #####   ##      ##
+    ###+    @@@  .####+.  @@@    +##+        ##   ####   ##  ##                 ##   ##      ##
+   .###.     @@. .####+. @@@     +###        ##    ##    ##  ##                  ##  ##     ##
+   .###+       .+#######+       .###+        ##          ##  ##          ##########  ########
+    .####+    .##++##++###.    +###+.
+     .+####+. .##+.   .+##  .+###+.
+        .++##+.+###++####..+#++.
+             .. .++###++  ..
+```
+
+</details>
+
+```text
+SYSTEM STATUS: BUILDING
+CONTROL MODE: HUMAN-IN-THE-LOOP
+DEFAULT POSTURE: PRIVATE · OBSERVABLE · REVERSIBLE
+```
+
 <p align="center">
-  <code>BUILD THE SYSTEM // OBSERVE THE SYSTEM // OWN THE SYSTEM</code>
-  <br />
-  <sub>MADNESS, DISCIPLINE & PANDA POWER.</sub>
+  <sub>Built by Leo Lara in South Florida. Marine veteran. Founder of MADPANDA3D. Still learning. Still shipping.</sub>
 </p>
